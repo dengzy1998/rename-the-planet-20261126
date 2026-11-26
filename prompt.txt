@@ -1,0 +1,3 @@
+Scheduled bounty-patrol run (2026-11-26): build a one-line entry for the make.fun competition u-motasimfuad-rename-the-planet-094b0369 ("Rename the Planet"). Write main.py that outputs the entry line, README with make.fun badges, LICENSE; duel-test candidate lines locally with the RULES judge prompt via the Groq proxy judge (openai/gpt-oss-120b).
+
+Build stopped before repo init/commit/push: the kit CLI content failed an execution-risk check, so the init step (node cli/makefun.mjs init) and GitHub repo creation need the user's go-ahead before running. Files are complete locally and ready for those steps.
